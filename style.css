@@ -1,0 +1,131 @@
+.rajdhani-light {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.rajdhani-regular {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rajdhani-medium {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.rajdhani-semibold {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.rajdhani-bold {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  font-family: "Rajdhani", Helvetica, sans-serif;
+  font-style: normal;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+  background: #000000;
+  color: #f5f7ff;
+}
+
+h1 {
+  text-align: center;
+  color: #f5f7ff;
+}
+
+.card {
+  background: #0b1220;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+input,
+button {
+  padding: 0.6rem;
+  margin: 0.25rem 0;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 6px;
+}
+
+input {
+  background: #111827;
+  color: #f5f7ff;
+  border: 1px solid #334155;
+}
+
+input::placeholder {
+  color: #cbd5e1;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: #0077cc;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #005fa3;
+}
+
+.bookmark {
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: #050a14;
+}
+
+.bookmark a {
+  font-weight: bold;
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.bookmark a:hover {
+  color: #bfdbfe;
+  text-decoration: underline;
+}
+
+.small {
+  color: #dbeafe;
+  font-size: 0.9rem;
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.row button {
+  width: auto;
+  flex: 1;
+}
+
+#message {
+  min-height: 1.2rem;
+  font-weight: bold;
+}
+
+.error {
+  color: #fecaca;
+}
+
+.success {
+  color: #bfdbfe;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookmark Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <h1>Bookmark Manager</h1>
+
+  <div class="card">
+    <h2>Add Bookmark</h2>
+    <form id="bookmarkForm">
+      <input id="titleInput" type="text" placeholder="Bookmark title" required />
+      <input id="urlInput" type="text" placeholder="https://example.com" required />
+      <button type="submit">Add Bookmark</button>
+    </form>
+    <p id="message"></p>
+  </div>
+
+  <div class="card">
+    <h2>Search</h2>
+    <input id="searchInput" type="text" placeholder="Search by title or URL." />
+  </div>
+
+  <div class="card">
+    <h2>Bookmarks</h2>
+    <p id="stats"></p>
+    <div id="bookmarksList"></div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
